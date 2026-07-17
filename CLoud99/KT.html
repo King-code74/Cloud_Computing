@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information Form</title>
+  <link rel="stylesheet" href="KT.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Information</h1>
+    
+    <form id="studentForm" action="#" method="POST">
+      <!-- Full Name Field -->
+      <div class="form-group">
+        <label for="fullname">Full Name: <span class="required">*</span></label>
+        <input type="text" id="fullname" name="fullname" 
+               placeholder="Enter your full name" required>
+      </div>
+
+      <!-- Index Number Field -->
+      <div class="form-group">
+        <label for="indexNumber">Index Number: <span class="required">*</span></label>
+        <input type="text" id="indexNumber" name="indexNumber" 
+               placeholder="Enter your index number" required>
+      </div>
+
+      <!-- Submit Button -->
+      <div class="form-actions">
+        <button type="reset" class="btn btn-secondary">Clear</button>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
